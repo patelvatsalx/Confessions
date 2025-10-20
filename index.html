@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confessions - Share Your Thoughts Anonymously</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🤫 Confessions</h1>
+                <p class="tagline">Share your thoughts anonymously</p>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Submission Form -->
+            <section class="submission-section">
+                <div class="form-container">
+                    <h2>Share Your Confession</h2>
+                    <form id="confessionForm">
+                        <div class="form-group">
+                            <textarea 
+                                id="confessionText" 
+                                placeholder="Write your confession here... (max 500 characters)"
+                                maxlength="500"
+                                required
+                            ></textarea>
+                            <div class="char-count">
+                                <span id="charCount">0</span>/500
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Post Confession</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Stats -->
+            <section class="stats-section">
+                <div class="stat-card">
+                    <span class="stat-number" id="totalConfessions">0</span>
+                    <span class="stat-label">Total Confessions</span>
+                </div>
+            </section>
+
+            <!-- Confessions Feed -->
+            <section class="feed-section">
+                <div class="feed-header">
+                    <h2>Recent Confessions</h2>
+                    <div class="sort-controls">
+                        <button class="sort-btn active" data-sort="newest">Newest</button>
+                        <button class="sort-btn" data-sort="oldest">Oldest</button>
+                        <button class="sort-btn" data-sort="popular">Most Liked</button>
+                    </div>
+                </div>
+                <div id="confessionsFeed" class="confessions-feed">
+                    <div class="empty-state">
+                        <p>No confessions yet. Be the first to share!</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Confessions. All confessions are anonymous and stored locally.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
